@@ -1,0 +1,8 @@
+# Test output and map-build inputs (see tools/)
+tools/screenshots/
+tools/osm-data/
+tools/manhattan_hoods.geojson
+tools/manhattan_data.js
+__pycache__/
+.venv/
+.DS_Store
